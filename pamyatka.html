@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>Памятка пациента после ЭВЛК и минифлебэктомии — Силивейстр В.А.</title>
+  <meta name="description" content="Рекомендации по восстановлению после эндовазальной лазерной коагуляции и минифлебэктомии: режим по дням, образ жизни и ответы на частые вопросы.">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Памятка пациента после ЭВЛК и минифлебэктомии">
+  <meta property="og:description" content="Режим по дням, правила ношения компрессионного трикотажа и ответы на частые вопросы. Врач-флеболог Силивейстр В.А.">
+  <meta property="og:url" content="https://flebolog-siliveystr.github.io/welcome/pamyatka.html">
+
+  <style>
+    :root {
+      --bg-page: #F4F7FB;
+      --bg-card: #FFFFFF;
+      --text-main: #1A2433;
+      --text-muted: #475569;
+      --blue-deep: #133B6B;
+      --blue-mid: #1F62A8;
+      --blue-soft: #EAF2FB;
+      --accent: #0F766E;
+      --accent-hover: #0C5E58;
+      --accent-soft: #EDF8F6;
+      --border: #D5E2EF;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 680px; margin: 0 auto; padding: 12px 12px 32px; }
+
+    .top-bar { display: flex; gap: 10px; margin-bottom: 10px; }
+
+    .top-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 48px; padding: 10px 14px; border-radius: 12px;
+      font-size: 15px; font-weight: 700; text-decoration: none; border: none; cursor: pointer;
+    }
+
+    .btn-back { flex: 1; background: #FFFFFF; color: var(--blue-deep); border: 1.5px solid var(--blue-mid); }
+    .btn-print { background: var(--accent); color: #FFFFFF; }
+    .btn-print:hover { background: var(--accent-hover); }
+
+    .print-hint {
+      font-size: 13px; color: var(--text-muted); background: #FFFFFF;
+      border: 1px dashed var(--border); border-radius: 10px;
+      padding: 8px 12px; margin-bottom: 12px; display: none;
+    }
+    .print-hint.visible { display: block; }
+
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; margin-bottom: 12px;
+    }
+
+    .memo-header { border-top: 4px solid var(--blue-deep); }
+    .memo-title { font-size: 20px; line-height: 1.25; color: var(--blue-deep); font-weight: 700; margin-bottom: 4px; }
+    .memo-sub { font-size: 15px; color: var(--text-muted); margin-bottom: 12px; }
+
+    .info-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    .info-table td { border: 1px solid var(--border); padding: 8px 10px; vertical-align: top; }
+    .info-label { display: block; font-size: 12.5px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.02em; margin-bottom: 2px; }
+    .info-link { color: var(--blue-mid); font-weight: 700; text-decoration: none; word-break: break-word; }
+    .info-link:hover { text-decoration: underline; }
+
+    h2 {
+      font-size: 18px; color: var(--blue-deep); background: var(--blue-soft);
+      padding: 8px 12px; border-left: 4px solid var(--accent); border-radius: 8px; margin-bottom: 12px;
+    }
+
+    .day-block + .day-block { margin-top: 12px; padding-top: 12px; border-top: 1px solid #EEF3F8; }
+    .day-title { font-size: 16px; font-weight: 700; color: var(--blue-deep); margin-bottom: 6px; }
+    ul.clean-list { padding-left: 18px; }
+    ul.clean-list li + li { margin-top: 6px; }
+
+    .rec-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    .rec-table th { text-align: left; padding: 9px 10px; font-size: 15px; border: 1px solid var(--border); }
+    .th-yes { background: var(--accent-soft); color: var(--accent-hover); }
+    .th-no { background: var(--blue-soft); color: var(--blue-deep); }
+    .rec-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; width: 50%; }
+    .rec-table ul { padding-left: 16px; }
+    .rec-table li + li { margin-top: 5px; }
+
+    .norm-list { list-style: none; }
+    .norm-list li { padding: 8px 0; border-bottom: 1px solid #EEF3F8; }
+    .norm-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .norm-list strong { color: var(--blue-deep); }
+
+    .safety-note {
+      margin-top: 12px; padding: 10px 12px; background: var(--blue-soft);
+      border-left: 4px solid var(--blue-mid); border-radius: 8px; font-size: 15px;
+    }
+
+    .sign { margin-top: 12px; text-align: right; font-weight: 700; color: var(--blue-deep); font-size: 16px; }
+
+    .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .soc-btn {
+      display: flex; align-items: center; justify-content: center; min-height: 48px;
+      padding: 10px 12px; border-radius: 10px; color: #FFFFFF; text-decoration: none;
+      font-weight: 700; font-size: 15px;
+    }
+    .soc-tg { background: #1D7BBF; }
+    .soc-ig { background: #1F62A8; }
+    .soc-pd { background: #1D5FA8; }
+    .soc-np { background: #1C7C54; }
+
+    .print-only { display: none; }
+    .qr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; text-align: center; }
+    .qr-box { border: 1px solid var(--border); border-radius: 8px; padding: 8px 6px; }
+    .qr-box img { width: 86px; height: 86px; object-fit: contain; display: block; margin: 0 auto 4px; }
+    .qr-caption { font-size: 8.5pt; font-weight: 700; color: var(--blue-deep); }
+
+    @media (max-width: 540px) {
+      .info-table tr { display: grid; grid-template-columns: 1fr; }
+      .rec-table thead { display: none; }
+      .rec-table tr, .rec-table td { display: block; width: 100%; }
+      .rec-table td:first-child::before { content: "Рекомендуется:"; display: block; font-weight: 700; color: var(--accent-hover); margin-bottom: 4px; }
+      .rec-table td:last-child::before { content: "Временно лучше воздержаться:"; display: block; font-weight: 700; color: var(--blue-deep); margin-bottom: 4px; }
+      .social-grid { grid-template-columns: 1fr; }
+    }
+
+    @page { size: A4 portrait; margin: 10mm 12mm; }
+
+    @media print {
+      * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      body { background: #FFFFFF; font-size: 10pt; line-height: 1.32; margin: 0; }
+      .wrap { max-width: 100%; padding: 0; }
+      .no-print, .screen-only { display: none !important; }
+      .print-only { display: block !important; }
+      .card { box-shadow: none; padding: 10px 12px; margin-bottom: 8px; border-radius: 8px; }
+      .memo-title { font-size: 14pt; }
+      .memo-sub { font-size: 10pt; margin-bottom: 6px; }
+      .info-table { font-size: 9.5pt; }
+      .info-table td { padding: 5px 8px; }
+      h2 { font-size: 11.5pt; padding: 5px 8px; margin-bottom: 7px; break-after: avoid; }
+      .day-block + .day-block { margin-top: 6px; padding-top: 6px; }
+      .day-title { font-size: 10pt; margin-bottom: 3px; }
+      .rec-table { font-size: 9.5pt; }
+      .rec-table th, .rec-table td { padding: 6px 8px; }
+      .norm-list li { padding: 5px 0; }
+      .page-break { break-before: page; page-break-before: always; }
+      .card, table, .qr-grid { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+
+    <div class="top-bar no-print">
+      <a class="top-btn btn-back" href="index.html">← На визитку врача</a>
+      <button class="top-btn btn-print" type="button" onclick="handlePrint()">Распечатать (А4)</button>
+    </div>
+
+    <div id="printHint" class="print-hint no-print">
+      Если кнопка печати не срабатывает внутри встроенного браузера Telegram или Instagram, нажмите «⋯» в углу экрана и выберите <strong>«Открыть в браузере»</strong> (Safari / Chrome).
+    </div>
+
+    <section class="card memo-header">
+      <h1 class="memo-title">Памятка пациента после ЭВЛК и минифлебэктомии</h1>
+      <p class="memo-sub">Силивейстр Вячеслав Александрович · Врач-хирург, флеболог</p>
+
+      <table class="info-table">
+        <tr>
+          <td style="width: 50%;">
+            <span class="info-label">Телефон администратора</span>
+            <a class="info-link" href="tel:+79119883777">+7 (911) 988-37-77</a>
+          </td>
+          <td style="width: 50%;">
+            <span class="info-label">Электронная почта врача</span>
+            <a class="info-link" href="mailto:rakazap@gmail.com">rakazap@gmail.com</a>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <span class="info-label">Страница врача на сайте больницы и запись на приём</span>
+            <a class="info-link" href="https://spbkbran.ru/ru/doctors/veiw/307/" target="_blank" rel="noopener noreferrer">spbkbran.ru/ru/doctors/veiw/307/ ↗</a>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>1. Режим по дням</h2>
+
+      <div class="day-block">
+        <div class="day-title">1-е сутки после процедуры</div>
+        <ul class="clean-list">
+          <li><strong>Пешая прогулка:</strong> сразу после процедуры необходимо походить пешком <strong>30–40 минут</strong> в спокойном темпе, полноценно сгибая ногу в колене и голеностопе.</li>
+          <li>В первые сутки (иногда до 3 суток) возможны небольшие сукровичные выделения из проколов.</li>
+          <li>В первый день редко возможно повышение температуры тела до <strong>37,5 °C</strong>.</li>
+          <li><strong>Вечер 1-х суток:</strong> сон в послеоперационных повязках (если имеются) и в компрессионном трикотаже. При необходимости можно принять <strong>НПВС</strong>, назначенный врачом, за 1–1,5 часа до сна.</li>
+        </ul>
+      </div>
+
+      <div class="day-block">
+        <div class="day-title">2-е сутки (утро и день)</div>
+        <ul class="clean-list">
+          <li>Утром и днём ничего снимать и трогать не нужно — оставайтесь в компрессионном трикотаже и повязках.</li>
+        </ul>
+      </div>
+
+      <div class="day-block">
+        <div class="day-title">2-е сутки (вечер — первое снятие)</div>
+        <ul class="clean-list">
+          <li>Впервые снимите компрессионный трикотаж и аккуратно уберите повязки (если салфетка или пластырь присохли, не отрывайте насухую — спокойно размочите под тёплой водой в душе).</li>
+          <li>Примите тёплый душ с привычным для вас мылом или гелем для душа, аккуратно промойте ноги ладонью (не трите мочалкой).</li>
+          <li>Ежедневно в течение <strong>5 дней</strong> обрабатывайте проколы антисептиком (например, водным раствором хлоргексидина) и заклеивайте бактерицидным пластырем (при раздражении кожи используйте гипоаллергенный пластырь на бумажной или нетканой основе).</li>
+        </ul>
+      </div>
+
+      <div class="day-block">
+        <div class="day-title">3–7-е сутки</div>
+        <ul class="clean-list">
+          <li>С утра 3-х суток носите компрессионный трикотаж в дневном режиме <strong>7 дней</strong> (если врач не назначил иной индивидуальный срок), далее — по необходимости: для уменьшения отёчности и неприятных ощущений. По согласованию с врачом возможен переход на компрессионный гольф и подбор дальнейшего класса компрессии.</li>
+        </ul>
+      </div>
+
+      <div class="day-block">
+        <div class="day-title">7–14-е сутки (контрольный осмотр)</div>
+        <ul class="clean-list">
+          <li>Осмотр и УЗДС (УЗИ вен) обычно проводятся в первые <strong>7–14 дней</strong>. Точные дата и время указаны в выписной справке.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Рекомендации по образу жизни и препаратам до осмотра</h2>
+      <table class="rec-table">
+        <thead>
+          <tr>
+            <th class="th-yes">Рекомендуется</th>
+            <th class="th-no">Временно лучше воздержаться</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <ul>
+                <li>Ежедневная спокойная ходьба и обычная бытовая активность.</li>
+                <li>Регулярный душ и гигиена ног.</li>
+                <li>При перелётах и длительных поездках (свыше 4–5 часов) — надевать компрессионный трикотаж и разминать ноги.</li>
+                <li>Приём препаратов, назначенных врачом (флеботоники, НПВС, антикоагулянты при назначении).</li>
+              </ul>
+            </td>
+            <td>
+              <ul>
+                <li>Силовые тренировки в зале и подъём тяжестей.</li>
+                <li>Баня, сауна, горячие ванны, солярий и активный загар.</li>
+                <li>Алкоголь на время приёма НПВС и антикоагулянтов.</li>
+                <li>Нанесение крема под силиконовую резинку чулка (чтобы изделие не сползало).</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="page-break"></div>
+
+    <section class="card">
+      <h2>3. Что считается нормой</h2>
+      <ul class="norm-list">
+        <li><strong>Болезненность в первую неделю:</strong> умеренный дискомфорт в зоне вмешательства является нормальным.</li>
+        <li><strong>Чувство «тяжа» или «струны»:</strong> иногда из-за особенностей строения вены и конституции пациента по ходу закрытой вены может ощущаться безболезненное натяжение. Это нормальное явление, которое самостоятельно проходит в течение <strong>1–2 месяцев</strong>. Чтобы оно прошло быстрее, полезно больше ходить, делать зарядку и ЛФК.</li>
+        <li><strong>Синяки и уплотнения:</strong> синяки рассасываются за <strong>2–3 недели</strong>; плотные «бугорки» или уплотнения — это закрытые вены (нормальная реакция организма на вмешательство), они постепенно рассасываются за несколько месяцев.</li>
+        <li><strong>Чувствительность кожи:</strong> возможно временное локальное онемение или «мурашки» на небольшом участке голени — восстанавливается самостоятельно.</li>
+        <li><strong>Выступающие «ниточки»:</strong> после минифлебэктомии из проколов могут торчать тонкие оболочки вен (фасции). Они отпадают сами либо при дискомфорте аккуратно срезаются под корень маникюрными ножницами, обработанными антисептиком (спиртом или хлоргексидином).</li>
+        <li><strong>Сроки результата:</strong> видимый косметический эффект формируется в течение <strong>3–12 недель</strong>.</li>
+      </ul>
+
+      <div class="safety-note">
+        При выраженной боли, сильном отёке, кровотечении или температуре выше 38 °C — свяжитесь с лечащим врачом или обратитесь за медицинской помощью.
+      </div>
+
+      <p class="sign">С уважением, Силивейстр В.А.</p>
+    </section>
+
+    <section class="card screen-only">
+      <h2>Полезные каналы и отзывы</h2>
+      <p style="font-size: 14.5px; color: var(--text-muted);">Нажмите на нужную кнопку, чтобы перейти в канал или оставить отзыв:</p>
+      <div class="social-grid">
+        <a class="soc-btn soc-tg" href="https://t.me/flebolog_siliveystr" target="_blank" rel="noopener noreferrer">Telegram @flebolog_siliveystr ↗</a>
+        <a class="soc-btn soc-ig" href="https://www.instagram.com/flebolog_siliveystr" target="_blank" rel="noopener noreferrer">Instagram @flebolog_siliveystr ↗</a>
+        <a class="soc-btn soc-pd" href="https://prodoctorov.ru/spb/vrach/466617-silivyayster/" target="_blank" rel="noopener noreferrer">Отзывы на ПроДокторов ↗</a>
+        <a class="soc-btn soc-np" href="https://napopravku.ru/spb/doctor-profile/silivjejstjer-vjachjeslav-aljeksandrovich/" target="_blank" rel="noopener noreferrer">Отзывы на НаПоправку ↗</a>
+      </div>
+    </section>
+
+    <section class="card print-only">
+      <h2>Онлайн-контакты и каналы врача</h2>
+      <div class="qr-grid">
+        <div class="qr-box">
+          <img src="img/logo-ran.png" alt="СПб больница РАН">
+          <div class="qr-caption">Сайт больницы:<br>spbkbran.ru</div>
+        </div>
+        <div class="qr-box">
+          <img src="img/qr-tg.png" alt="QR Telegram">
+          <div class="qr-caption">Telegram:<br>@flebolog_siliveystr</div>
+        </div>
+        <div class="qr-box">
+          <img src="img/qr-ig.png" alt="QR Instagram">
+          <div class="qr-caption">Instagram:<br>@flebolog_siliveystr</div>
+        </div>
+      </div>
+      <p style="font-size: 8.5pt; color: var(--text-muted); margin-top: 6px; text-align: center;">
+        Отзывы о враче: prodoctorov.ru/spb/vrach/466617-silivyayster/ · napopravku.ru · СПб больница РАН, пр. Тореза, 72
+      </p>
+    </section>
+
+  </main>
+
+  <script>
+    function handlePrint() {
+      var ua = navigator.userAgent || '';
+      var isInApp = /Telegram|Instagram|FBAN|FBAV|FB_IAB|Line|Viber|WhatsApp/i.test(ua);
+      if (isInApp) {
+        document.getElementById('printHint').classList.add('visible');
+      }
+      window.print();
+      if (!isInApp) {
+        setTimeout(function() {
+          document.getElementById('printHint').classList.add('visible');
+        }, 1200);
+      }
+    }
+  </script>
+</body>
+</html>
