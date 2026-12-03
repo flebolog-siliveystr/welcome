@@ -79,7 +79,7 @@
     }
 
     .hero-banner {
-      background: linear-gradient(135deg, #D5E8F7 0%, #D4EFEA 100%);
+      background: #DCEAF3;
       padding: 18px 20px 64px;
       border-bottom: 1px solid #D2E3EE;
     }
@@ -213,11 +213,11 @@
     .anchor-pill .star { color: #D97706; font-size: 13.5px; }
 
     .anchor-pill-tg {
-      background: var(--accent-soft);
-      border-color: #C7E3DE;
-      color: var(--accent-hover);
+      background: var(--blue-soft);
+      border-color: #CFE0F2;
+      color: var(--navy);
     }
-    .anchor-pill-tg:hover { background: #D9EFEA; }
+    .anchor-pill-tg:hover { background: #DCEAF8; }
 
     /* Заголовки секций */
     .section-title {
@@ -253,6 +253,8 @@
       text-decoration: none;
       transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
       cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(20, 54, 92, 0.12);
     }
 
     .btn:active { transform: scale(0.988); }
@@ -263,7 +265,11 @@
       align-items: center;
       gap: 12px;
       text-align: left;
+      flex: 1;
+      min-width: 0;
     }
+
+    .btn-left > span:last-child { min-width: 0; }
 
     .btn-icon-box {
       width: 40px;
@@ -430,6 +436,8 @@
 
     .visit-list strong { color: var(--navy); }
 
+    .visit-list li p { margin-top: 6px; }
+
     /* Профиль работы */
     .service-list {
       list-style: none;
@@ -479,8 +487,8 @@
 
     /* Блок «Информация для пациентов» */
     .card-memo {
-      background: linear-gradient(135deg, #E7F5F2 0%, #EFF7FA 100%);
-      border-color: #C7E3DE;
+      background: #FFFFFF;
+      border-color: var(--border);
     }
 
     .memo-lead {
@@ -490,13 +498,13 @@
     }
 
     .card-memo .btn-clean {
-      background: #FFFFFF;
-      border-color: #CCE2DF;
-      box-shadow: 0 3px 12px rgba(14, 107, 99, 0.07);
+      background: var(--bg-subtle);
+      border-color: var(--border);
+      box-shadow: none;
     }
 
-    .card-memo .btn-clean:hover { border-color: var(--accent); }
-    .card-memo .btn-icon-box { background: var(--accent-soft); color: var(--accent); }
+    .card-memo .btn-clean:hover { border-color: var(--border-strong); }
+    .card-memo .btn-icon-box { background: var(--blue-soft); color: var(--navy); }
 
     /* Отзывы и блог */
     .group-label {
@@ -759,10 +767,15 @@
         </summary>
         <div class="spoiler-body">
           <ul class="visit-list">
-            <li><strong>Осмотр и УЗИ за один визит:</strong> беседа, осмотр и дуплексное сканирование вен (УЗДС) проходят сразу на приёме и занимают около 30 минут.</li>
-            <li><strong>Подготовка не требуется:</strong> достаточно надеть удобную одежду, которую легко снять для осмотра ног.</li>
-            <li><strong>Понятный план действий:</strong> вы получите подробное заключение и спокойные рекомендации — без спешки и навязывания лишних процедур.</li>
-            <li><strong>Если есть прошлые выписки:</strong> возьмите их с собой, чтобы оценить динамику.</li>
+            <li><strong>Осмотр и УЗИ за один визит:</strong> сначала обсудим ваши жалобы, затем проведу осмотр и дуплексное сканирование вен. Всё это занимает около 30 минут.</li>
+            <li><strong>Специальная подготовка не нужна:</strong> достаточно надеть удобную одежду, которую легко снять для осмотра ног.</li>
+            <li>
+              <strong>Разберёмся, какое лечение действительно необходимо.</strong>
+              <p>По результатам обследования расскажу о состоянии вен, объясню необходимость лечения и возможные варианты дальнейшей тактики.</p>
+              <p>Подробно расскажу, почему в вашем случае рекомендован тот или иной метод лечения, какие есть альтернативы и какого результата можно ожидать.</p>
+              <p><strong>Вы будете понимать, что мы делаем и зачем.</strong></p>
+            </li>
+            <li><strong>Учтём предыдущие обследования:</strong> если у вас есть предыдущие УЗИ, заключения или выписки, возьмите их с собой — это поможет оценить изменения в динамике.</li>
           </ul>
         </div>
       </details>
@@ -953,8 +966,8 @@
 
       <a class="btn btn-clean" href="https://yandex.ru/maps/org/klinicheskaya_bolnitsa_ran_tsentr_flebologii/128400339283/" target="_blank" rel="noopener noreferrer">
         <span class="btn-left">
-          <span class="btn-icon-box" style="background: #FDECEC;">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="#D92B2B" aria-hidden="true">
+          <span class="btn-icon-box" style="background: #E8F1FA;">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="#14365C" aria-hidden="true">
               <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
             </svg>
           </span>
